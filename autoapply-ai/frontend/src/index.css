@@ -1,9 +1,0 @@
-body{font-family:Inter,system-ui,Arial;margin:20px;background:#f8fafc}
-.container{max-width:900px;margin:0 auto;padding:20px;background:white;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,0.08)}
-label{display:block;margin-top:12px;font-weight:600}
-input,textarea{width:100%;padding:8px;margin-top:6px;border:1px solid #ccd; border-radius:6px}
-.buttons{margin-top:12px}
-button{margin-right:8px;padding:10px 14px;border-radius:8px;border:none;background:#2563eb;color:white}
-.score{margin-top:12px;font-weight:700}
-.screenshot img{border:1px solid #ddd;padding:8px;border-radius:6px}
-.footer{margin-top:20px}
